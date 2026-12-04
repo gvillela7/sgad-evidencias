@@ -1,0 +1,10 @@
+# Evidências geradas (prints, downloads, PDFs) ficam fora do repositório
+evidencias/
+# Credenciais nunca devem ser versionadas
+credenciais.json
+.sgad/
+# Python / sistema
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
