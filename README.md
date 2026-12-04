@@ -214,3 +214,4 @@ assets/                         capa, cabeçalho e fonte Inter (OFL)
 | `falha ao baixar o Chromium` | É um problema de rede ou proxy. Rode `"$(cat ~/.sgad/python)" -m playwright install chromium`. |
 | `PDF NÃO GERADO` | Leia a lista de problemas: CA reprovado, figura ausente, identificador fora do formato `G2MDS-1234` ou autor sem nome (rode o `setup.sh`). |
 | `externally-managed-environment` | O setup já contorna isso com `~/.sgad/venv`. Rode o `setup.sh` em vez de `pip install`. |
+
